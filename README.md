@@ -4,5 +4,5 @@ Your first Drafter website!
 https://drive.google.com/file/d/1lJyFDvK72sGvudemJ-MjSs8RUFG3_N_G/view?usp=sharing
 
 
-Link to webaite
+Link to website
 https://sergiomo2026.github.io/student-homework-organizer-site/
