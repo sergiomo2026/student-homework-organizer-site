@@ -55,12 +55,12 @@ def index(state: State) -> Page:
         Header("Student Homework Organizer"),
         "Welcome to your homework organizer, " + state.student_name + "!",
         "Use this website to keep track of your assignments.",
+        Button("Change Student Name", "change_name"),
         Button("Add an Assignment", "add_assignment"),
         Button("About This Website", "about"),
         Button("View All Assignments", "all_assignments"),
         Button("Assignments by Class", "class_assignments"),
         Button("View Completed Work", "completed_work"),
-        Button("Change Student Name", "change_name")
     ])
 
 
